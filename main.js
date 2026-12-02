@@ -3,6 +3,9 @@ const Day2 = require('./Day2/main');
 const Day3 = require('./Day3/main');
 const Day4 = require('./Day4/main');
 const Day5 = require('./Day5/main');
+const Day6 = require('./Day6/main');
+const Day7 = require('./Day7/main');
+const Day8 = require('./Day8/main');
 
 // const day1 = new Day1('./inputs/puzzleInput_1.txt'); // https://adventofcode.com/2024/day/1/input
 // day1.run();
@@ -16,5 +19,15 @@ const Day5 = require('./Day5/main');
 // const day4 = new Day4('./inputs/puzzleInput_4.txt'); // https://adventofcode.com/2024/day/4/input
 // day4.run();
 
-const day5 = new Day5('./inputs/puzzleInput_5.txt'); // https://adventofcode.com/2024/day/5/input
-day5.run();
+// const day5 = new Day5('./inputs/puzzleInput_5.txt'); // https://adventofcode.com/2024/day/5/input
+// day5.run();
+
+// const day6 = new Day6('./inputs/puzzleInput_6.txt'); // https://adventofcode.com/2024/day/6/input
+// day6.run();
+
+// const day7 = new Day7('./inputs/puzzleInput_7.txt'); // https://adventofcode.com/2024/day/7/input
+// day7.run();
+
+const day8 = new Day8('./inputs/puzzleInput_8.txt'); // https://adventofcode.com/2024/day/8/input
+// const day8 = new Day8('./inputs/test.txt'); // https://adventofcode.com/2024/day/8/input
+day8.run();
